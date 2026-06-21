@@ -1,2 +1,32 @@
+# Node modules (global, backend, frontend)
+node_modules/
 /node_modules
-/package-lock.json
+backend/node_modules/
+frontend/node_modules/
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# Production builds
+dist/
+frontend/dist/
+build/
+
+# Database files & Local Redis dumps
+mongodb-data/
+*.rdb
+dump.rdb
+
+# Log files
+*.log
+backend/src/utils/mongodb-data/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS specific files
+.DS_Store
+Thumbs.db
